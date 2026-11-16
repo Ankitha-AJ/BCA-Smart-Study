@@ -45,3 +45,26 @@ This project aims to help BCA students prepare for examinations through organize
 
 ## Developed By
 Ankitha J
+
+## Project Screenshots
+
+### Home Page
+![Home Page](screenshots/screen1.png)
+
+### Screenshot 2
+![Screenshot 2](screenshots/screen2.png)
+
+### Screenshot 3
+![Screenshot 3](screenshots/screen3.png)
+
+### Screenshot 4
+![Screenshot 4](screenshots/screen4.png)
+
+### Screenshot 5
+![Screenshot 5](screenshots/screen5.png)
+
+### Screenshot 6
+![Screenshot 6](screenshots/screen6.png)
+
+### Screenshot 7
+![Screenshot 7](screenshots/screen7.png)
