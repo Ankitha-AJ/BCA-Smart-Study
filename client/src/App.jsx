@@ -239,7 +239,7 @@ const openStudyTopic = (topic, unit) => {
   }, 200);
 };
 
-  const API = "http://localhost:5001/api/auth";
+  const API = "https://bca-smart-study-api.onrender.com/api/auth";
 
   const semesters = Object.keys(syllabus);
   const subjects = syllabus[selectedSemester] || [];
